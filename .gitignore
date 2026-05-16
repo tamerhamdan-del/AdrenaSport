@@ -1,0 +1,9 @@
+/build/
+/dist/
+/submission/
+/nbproject/private/
+*.class
+*.log
+*.zip
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Main-Class: adrenasport.AdrenaSport
+Class-Path: lib/mysql-connector-j-9.7.0.jar
+X-COMMENT: Main-Class will be added automatically by build
+
